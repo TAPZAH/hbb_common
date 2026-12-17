@@ -113,8 +113,10 @@ const CHARS: &[char] = &[
     'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
 ];
 
-pub const RENDEZVOUS_SERVERS: &[&str] = &["rs-ny.rustdesk.com"];
-pub const RS_PUB_KEY: &str = "OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=";
+// Собственный сервер RustDesk (VPS krossexam.ru, /opt/rustdesk): адрес и публичный
+// ключ hbbs зашиты, поэтому собранные клиенты сразу работают на нём.
+pub const RENDEZVOUS_SERVERS: &[&str] = &["rd.krossexam.ru"];
+pub const RS_PUB_KEY: &str = "R0dVemdb8wIB3+l0YrOLVUnPnMrsy7DLH9gYdUUXlhQ=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
